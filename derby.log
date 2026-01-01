@@ -1,0 +1,13 @@
+----------------------------------------------------------------
+Tue Dec 30 23:12:31 GMT+08:00 2025:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.17.1.0 - (1913217): instance a816c00e-019b-6fd1-5f8c-00000cde3e88 
+on database directory C:\Users\rosha\OneDrive\Desktop\oop\final-project-BestieofTAR11\moodDB with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@14dad5dc 
+Loaded from file:/C:/Users/rosha/AppData/Local/Coursier/cache/v1/https/repo1.maven.org/maven2/org/apache/derby/derby/10.17.1.0/derby-10.17.1.0.jar
+java.vendor=Oracle Corporation
+java.runtime.version=25.0.1+8-27
+user.dir=C:\Users\rosha\OneDrive\Desktop\oop\final-project-BestieofTAR11
+os.name=Windows 11
+os.arch=amd64
+os.version=10.0
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''
